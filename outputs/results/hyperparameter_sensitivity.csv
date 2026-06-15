@@ -1,0 +1,15 @@
+﻿algorithm,param,value,test_accuracy
+KNN,k,1.0,0.8976982097186701
+KNN,k,3.0,0.9141395688710267
+KNN,k,5.0,0.9159663865546218
+KNN,k,7.0,0.9181585677749361
+KNN,k,11.0,0.9159663865546218
+DecisionTree,max_depth,4.0,0.823894775301425
+DecisionTree,max_depth,8.0,0.8903909389842893
+DecisionTree,max_depth,12.0,0.8801607599561564
+DecisionTree,max_depth,16.0,0.8735842162952138
+DecisionTree,max_depth,20.0,0.8739495798319328
+LogisticRegression,learning_rate,0.01,0.7552064303982463
+LogisticRegression,learning_rate,0.05,0.8589696748264524
+LogisticRegression,learning_rate,0.1,0.8710266715381805
+LogisticRegression,learning_rate,0.2,0.8743149433686518

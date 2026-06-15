@@ -1,0 +1,56 @@
+{
+  "train": {
+    "rows": 9527,
+    "missing_perimeter": 469,
+    "missing_solidity": 272,
+    "unique_labels": 25,
+    "label_examples": [
+      "B0MBAY",
+      "BARBUNYA",
+      "BARBUNYA ",
+      "BOMBAY",
+      "BOMBAY ",
+      "CALI",
+      "CALI ",
+      "D3RMAS0N",
+      "DERMASON",
+      "DERMASON "
+    ]
+  },
+  "val": {
+    "rows": 1347,
+    "missing_perimeter": 62,
+    "missing_solidity": 41,
+    "unique_labels": 24,
+    "label_examples": [
+      "B0MBAY",
+      "BARBUNYA",
+      "BARBUNYA ",
+      "BOMBAY",
+      "BOMBAY ",
+      "CALI",
+      "D3RMAS0N",
+      "DERMASON",
+      "DERMASON ",
+      "H0R0Z"
+    ]
+  },
+  "test": {
+    "rows": 2737,
+    "missing_perimeter": 146,
+    "missing_solidity": 75,
+    "unique_labels": 24,
+    "label_examples": [
+      "B0MBAY",
+      "BARBUNYA",
+      "BARBUNYA ",
+      "BOMBAY",
+      "BOMBAY ",
+      "CALI",
+      "D3RMAS0N",
+      "DERMASON",
+      "DERMASON ",
+      "H0R0Z"
+    ]
+  }
+}

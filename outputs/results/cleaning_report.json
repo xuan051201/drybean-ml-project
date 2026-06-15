@@ -1,0 +1,11 @@
+{
+  "train_raw": 9527,
+  "train_clean": 8909,
+  "val_raw": 1347,
+  "val_clean": 1347,
+  "test_raw": 2737,
+  "test_clean": 2737,
+  "removed_invalid_labels_train": 0,
+  "missing_perimeter_train": 469,
+  "missing_solidity_train": 272
+}
