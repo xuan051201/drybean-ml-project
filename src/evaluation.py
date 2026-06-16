@@ -44,7 +44,7 @@ def evaluate_model(model: BaseClassifier, x: np.ndarray, y: np.ndarray) -> dict:
     return {"accuracy": acc, "report": report, "predictions": preds}
 
 
-def train_and_evaluate_all(data: dict) -> pd.DataFrame:
+def train_and_evaluate_all(data: dict, return_models: bool = False) -> pd.DataFrame | tuple[pd.DataFrame, dict[str, BaseClassifier]]:
     """训练全部算法并在 train/val/test 上评估。"""
     _ensure_dirs()
     rows = []
@@ -95,6 +95,8 @@ def train_and_evaluate_all(data: dict) -> pd.DataFrame:
 
     results_df = pd.DataFrame(rows).sort_values("test_accuracy", ascending=False)
     results_df.to_csv(RESULT_DIR / "accuracy_comparison.csv", index=False, encoding="utf-8-sig")
+    if return_models:
+        return results_df, trained_models
     return results_df
 
 

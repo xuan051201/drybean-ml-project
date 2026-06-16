@@ -2,6 +2,16 @@
 
 > 课程：机器学习与项目实践 (AIT209) | 数据集：Dry Bean Dataset（含人为污染）
 
+**GitHub 仓库**：https://github.com/xuan051201/machine-learning-final-project
+
+## 给老师 / 评审者
+
+| 内容 | 位置 |
+|------|------|
+| 完整报告 | [期末作业报告.md](./期末作业报告.md) |
+| 命令行跑实验 | `python main.py` |
+| **可视化展示平台** | `streamlit run app.py`（见下方） |
+
 ## 项目简介
 
 本项目基于 **Dry Bean（干豆）** 数据集，完成从数据探索、清洗、特征工程到多算法训练评估的全流程机器学习项目。数据包含 16 维形态学特征，目标为 7 类豆子品种分类。
@@ -22,7 +32,9 @@
 │       ├── decision_tree.py   # 决策树 CART（从零实现）
 │       ├── logistic_regression.py  # Softmax 逻辑回归（从零实现）
 │       └── sklearn_rf.py      # RandomForest（sklearn 默认参数）
-├── main.py                    # 统一入口
+├── main.py                    # 统一入口（命令行）
+├── app.py                     # 可视化展示平台（Streamlit）
+├── 启动展示平台.bat            # 一键启动展示界面
 ├── outputs/
 │   ├── figures/               # 可视化图表
 │   └── results/               # 实验结果 CSV/JSON
@@ -36,11 +48,48 @@
 # 1. 安装依赖
 pip install -r requirements.txt
 
-# 2. 运行完整流程
+# 2. 运行完整流程（命令行）
 python main.py
+
+# 3. 启动可视化展示平台（浏览器界面）
+streamlit run app.py
+# 或双击 启动展示平台.bat
 ```
 
 运行后将自动完成：EDA → 数据清洗 → 4 种算法训练 → 多维度对比实验 → 结果与图表输出。
+
+## 可视化展示平台
+
+项目提供 **Streamlit 网页界面**，适合课堂展示与答辩演示：
+
+```bash
+streamlit run app.py
+```
+
+或双击 **`启动展示平台.bat`**，浏览器会自动打开 `http://localhost:8501`。
+
+| 页面 | 功能 |
+|------|------|
+| 项目概览 | 核心指标、算法排行榜、准确率总览 |
+| 数据探索 | 脏数据分析、EDA 图表 |
+| 数据处理 | 清洗流程与规则说明 |
+| 算法对比 | 各算法详情、混淆矩阵、超参数 |
+| 鲁棒性分析 | 噪声实验、公平性对比 |
+| 在线预测 | 输入特征实时预测豆子类别 |
+
+> 若已运行过 `python main.py`，平台会直接加载已有结果，秒开；在线预测页首次需训练模型。
+
+### 在线部署（可选，老师免安装直接访问）
+
+可将展示平台部署到 [Streamlit Community Cloud](https://share.streamlit.io/)（免费）：
+
+1. 登录 https://share.streamlit.io ，用 GitHub 账号授权  
+2. 选择仓库 `xuan051201/machine-learning-final-project`  
+3. **Main file path** 填：`app.py`  
+4. 点击 Deploy，等待 1~2 分钟  
+5. 获得类似 `https://xxx.streamlit.app` 的链接，写入报告/PPT 即可  
+
+部署后老师**点开链接即可在浏览器查看**，无需本地安装 Python。
 
 ## 数据说明
 
@@ -100,8 +149,8 @@ python main.py
 ## 依赖
 
 - Python 3.9+
-- numpy, pandas, matplotlib, seaborn, scikit-learn
+- numpy, pandas, matplotlib, seaborn, scikit-learn, streamlit
 
 ## 作者
 
-机器学习与项目实践 2026 期末作业
+机器学习与项目实践 2026 期末作业 · [GitHub](https://github.com/xuan051201/machine-learning-final-project)
