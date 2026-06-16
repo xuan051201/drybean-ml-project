@@ -1,7 +1,8 @@
 # Dry Bean 分类期末项目
 
 > 课程：机器学习与项目实践 (AIT209) | 数据集：Dry Bean Dataset（含人为污染）
-
+## 🖥️ 在线展示平台（免安装体验）
+点击链接直接体验：[https://drybean-ml-project-e5kvakike9atjvm9ab45ni.streamlit.app](https://drybean-ml-project-e5kvakike9atjvm9ab45ni.streamlit.app)
 **GitHub 仓库**：https://github.com/xuan051201/machine-learning-final-project
 
 ## 给老师 / 评审者
