@@ -328,7 +328,6 @@ def sidebar_controls() -> tuple[str, bool]:
             "数据处理",
             "算法对比",
             "鲁棒性分析",
-            "在线预测",
         ],
     )
 
